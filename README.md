@@ -57,7 +57,7 @@ More episodes are added as they are published.
 
 ## Companion book
 
-The full written course (chapters, test logs, exercises with solutions) is a separate paid PDF, the *Modal Tutorial for Beginners: Companion Book*. It is not part of this repository.
+The full written course (chapters, test logs, exercises with solutions) is a separate paid PDF, the [*Modal Tutorial for Beginners: Companion Book*](https://payhip.com/b/WJQo6). It is not part of this repository.
 
 ## License
 
