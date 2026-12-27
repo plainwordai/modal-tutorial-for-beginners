@@ -1,0 +1,2 @@
+# Your own test questions, one per line. Lines starting with # are ignored.
+# Exercise: add three of your own, then run evaluate.py again.

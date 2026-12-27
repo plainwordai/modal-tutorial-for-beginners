@@ -1,0 +1,300 @@
+{
+  "summary": {
+    "base": {
+      "questions": 6,
+      "good_shape": 0,
+      "one_line": 3,
+      "short": 0,
+      "finished": 0,
+      "mean_words": 49.8,
+      "mean_seconds": 2.36
+    },
+    "fine-tuned": {
+      "questions": 6,
+      "good_shape": 6,
+      "one_line": 6,
+      "short": 6,
+      "finished": 6,
+      "mean_words": 8.7,
+      "mean_seconds": 0.75
+    },
+    "base+instruction": {
+      "questions": 6,
+      "good_shape": 6,
+      "one_line": 6,
+      "short": 6,
+      "finished": 6,
+      "mean_words": 7.5,
+      "mean_seconds": 0.43
+    },
+    "fine-tuned+instruction": {
+      "questions": 6,
+      "good_shape": 6,
+      "one_line": 6,
+      "short": 6,
+      "finished": 6,
+      "mean_words": 8.5,
+      "mean_seconds": 0.8
+    }
+  },
+  "rows": [
+    {
+      "question": "Why did the chicken refuse to cross a road drawn on paper?",
+      "base": {
+        "answer": "The story you're referring to is likely \"The Tortoise and the Hare,\" which is an ancient fable from Greek mythology. In this tale, the hare initially wins the race but then gets too comfortable in his victory and takes a nap. The tortoise, who was not as fast but",
+        "words": 49,
+        "new_tokens": 60,
+        "seconds": 2.38,
+        "one_line": true,
+        "short": false,
+        "finished": false,
+        "good_shape": false
+      },
+      "base+instruction": {
+        "answer": "Because it was afraid of the \"road\" being too long!",
+        "words": 10,
+        "new_tokens": 14,
+        "seconds": 0.56,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned": {
+        "answer": "It was afraid of being eaten by a pencil.",
+        "words": 9,
+        "new_tokens": 11,
+        "seconds": 0.88,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned+instruction": {
+        "answer": "It was afraid of being \"chicken\" by it.",
+        "words": 8,
+        "new_tokens": 13,
+        "seconds": 0.86,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      }
+    },
+    {
+      "question": "Why did the chicken ask a pigeon for crossing advice?",
+      "base": {
+        "answer": "The story you're referring to is likely \"The Chicken and the Pigeon,\" which is a classic fable in English literature. In this tale, a chicken asks a pigeon for advice on how to cross a river that is too wide for it to swim across alone.\n\nHere's why the chicken",
+        "words": 50,
+        "new_tokens": 60,
+        "seconds": 2.39,
+        "one_line": false,
+        "short": false,
+        "finished": false,
+        "good_shape": false
+      },
+      "base+instruction": {
+        "answer": "Because he heard pigeons were experts at flying over fences!",
+        "words": 10,
+        "new_tokens": 13,
+        "seconds": 0.52,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned": {
+        "answer": "It wanted to know how it could get its head stuck in a door again.",
+        "words": 15,
+        "new_tokens": 17,
+        "seconds": 1.14,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned+instruction": {
+        "answer": "It wanted to know if it was on the right track.",
+        "words": 11,
+        "new_tokens": 13,
+        "seconds": 0.88,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      }
+    },
+    {
+      "question": "What happened when the chicken tried to cross a road that was under construction?",
+      "base": {
+        "answer": "As an AI developed by Alibaba Cloud, I am programmed to provide factual and accurate information based on my training data. However, it's important to note that this question is not only about the chicken crossing a road but also involves elements of urban planning and infrastructure development.\n\nWhen a chicken tries to cross a",
+        "words": 55,
+        "new_tokens": 60,
+        "seconds": 2.3,
+        "one_line": false,
+        "short": false,
+        "finished": false,
+        "good_shape": false
+      },
+      "base+instruction": {
+        "answer": "It became chicken-way!",
+        "words": 3,
+        "new_tokens": 6,
+        "seconds": 0.23,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned": {
+        "answer": "It got stuck in traffic.",
+        "words": 5,
+        "new_tokens": 7,
+        "seconds": 0.45,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned+instruction": {
+        "answer": "It had to wait for the \"road\" to be finished.",
+        "words": 10,
+        "new_tokens": 14,
+        "seconds": 0.91,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      }
+    },
+    {
+      "question": "Why did the chicken bring a vacuum cleaner to the crosswalk?",
+      "base": {
+        "answer": "The question \"Why did the chicken bring a vacuum cleaner to the crosswalk?\" is a play on words and pun. It combines two unrelated concepts: chickens (which typically don't use or need vacuum cleaners) and crosswalks (where people often walk). The answer to this riddle is that",
+        "words": 47,
+        "new_tokens": 60,
+        "seconds": 2.31,
+        "one_line": true,
+        "short": false,
+        "finished": false,
+        "good_shape": false
+      },
+      "base+instruction": {
+        "answer": "To clean up all those roadkill!",
+        "words": 6,
+        "new_tokens": 9,
+        "seconds": 0.35,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned": {
+        "answer": "It wanted to clean up its act.",
+        "words": 7,
+        "new_tokens": 9,
+        "seconds": 0.59,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned+instruction": {
+        "answer": "It wanted to clean up any accidents that might happen.",
+        "words": 10,
+        "new_tokens": 12,
+        "seconds": 0.82,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      }
+    },
+    {
+      "question": "What did the chicken do when it found a road leading nowhere?",
+      "base": {
+        "answer": "The chicken didn't do anything because roads don't lead to nowhere. Roads typically connect different locations or destinations. If there was no destination or purpose for the chicken's journey, then it wouldn't have any reason to act in a specific way. The question is somewhat anthropomorphized and doesn't",
+        "words": 48,
+        "new_tokens": 60,
+        "seconds": 2.38,
+        "one_line": true,
+        "short": false,
+        "finished": false,
+        "good_shape": false
+      },
+      "base+instruction": {
+        "answer": "It crossed over and continued on its way!",
+        "words": 8,
+        "new_tokens": 10,
+        "seconds": 0.4,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned": {
+        "answer": "It turned around and went back home.",
+        "words": 7,
+        "new_tokens": 9,
+        "seconds": 0.6,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned+instruction": {
+        "answer": "It took a detour.",
+        "words": 4,
+        "new_tokens": 7,
+        "seconds": 0.47,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      }
+    },
+    {
+      "question": "Why did the chicken cross the road?",
+      "base": {
+        "answer": "The classic question \"Why did the chicken cross the road?\" is often used as an example of a rhetorical question or a play on words. It's not meant to be taken seriously and doesn't have a literal answer in reality.\n\nIn this context, it could be interpreted as:\n\n1. **Play",
+        "words": 50,
+        "new_tokens": 60,
+        "seconds": 2.38,
+        "one_line": false,
+        "short": false,
+        "finished": false,
+        "good_shape": false
+      },
+      "base+instruction": {
+        "answer": "To get away from all those picky eaters!",
+        "words": 8,
+        "new_tokens": 12,
+        "seconds": 0.52,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned": {
+        "answer": "It wanted to get away from its own self-importance.",
+        "words": 9,
+        "new_tokens": 13,
+        "seconds": 0.85,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      },
+      "fine-tuned+instruction": {
+        "answer": "To get away from all those \"chicken\" jokes.",
+        "words": 8,
+        "new_tokens": 13,
+        "seconds": 0.84,
+        "one_line": true,
+        "short": true,
+        "finished": true,
+        "good_shape": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Environments and secrets
+.venv/
+venv/
+.env
+*.token
+.modal.toml
+__pycache__/
+
+# Run outputs written next to the code
+metrics.json
+loss_curve.png
+.ipynb_checkpoints/
+.DS_Store
+
+# Paid / private material: never publish
+*.pdf
+*.pptx
+*book-chapter*
+book/
+slides/
+_archive/
+episode-plan*
+instruction.md
